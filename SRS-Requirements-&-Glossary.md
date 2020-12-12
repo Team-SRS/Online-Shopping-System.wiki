@@ -163,8 +163,13 @@ information about an order, information about sold products etc.)
 ## Glossary
 
 SRS: Software Requirements Specification
+
 OSS: Online Shopping System
+
 GUI: Graphical User Interface
+
 BTRC : Bangladesh Telecommunication Regulatory Commission
+
 IEEE: Institute of Electrical and Electronic Engineers
+
 ER Diagram: Entity Relationship Diagram
