@@ -15,4 +15,4 @@
 
 > > > > > ICT Project Management Lab(ICE-4202)
 
-> > > > > 12. December 2020
+> > > > > 12 December 2020
