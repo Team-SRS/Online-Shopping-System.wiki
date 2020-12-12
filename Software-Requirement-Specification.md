@@ -1,9 +1,9 @@
 > > > > > ### Software Requirements Specification 
 > > > > > ### for
 
-> > > > > ### Online Shopping system
+> > > > > ### Online Shopping System
 
-> > > > > ### Prepared by
+> > > > > ### Prepared By
 
 > > > > > Tasmima Noushiba Mahbub (17511049)
 
